@@ -1,1 +1,43 @@
-
+{
+  "id": "community.akhilesh.bharatbinge",
+  "version": "1.0.0",
+  "name": "Bharat Binge",
+  "description": "Indian OTT movie and series discovery catalogs",
+  "resources": [
+    "catalog",
+    "meta"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "idPrefixes": [
+    "tt",
+    "tmdb:"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "netflix-movies",
+      "name": "Netflix Movies",
+      "extra": [
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "netflix-series",
+      "name": "Netflix Series",
+      "extra": [
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "prime-movies",
+      "name": "Prime Video Movies",
+      "extra": [
